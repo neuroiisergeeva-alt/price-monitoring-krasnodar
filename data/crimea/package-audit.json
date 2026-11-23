@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-16T13:24:27Z",
+  "at": "2026-11-23T15:47:11Z",
   "rows": [
     {
       "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=2806",
@@ -447,15 +447,6 @@
       "oldPack": 9,
       "calculatedArea": 6.372,
       "declaredArea": 6.37
-    },
-    {
-      "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=2328",
-      "title": "Вагонка штиль сосна/ель \"С\" 13*118(110)*2500мм*9шт",
-      "status": "ok",
-      "pack": 9,
-      "oldPack": 9,
-      "calculatedArea": 2.655,
-      "declaredArea": 2.66
     },
     {
       "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=1217",
@@ -1416,6 +1407,15 @@
       "oldPack": 9,
       "calculatedArea": 2.2302000000000004,
       "declaredArea": 2.23
+    },
+    {
+      "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=2328",
+      "title": "Вагонка штиль сосна/ель \"С\" 13*118(110)*2500мм*9шт",
+      "status": "ok",
+      "pack": 9,
+      "oldPack": 9,
+      "calculatedArea": 2.655,
+      "declaredArea": 2.66
     },
     {
       "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=2572",
@@ -3668,15 +3668,6 @@
       "declaredArea": 2.8
     },
     {
-      "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=1828",
-      "title": "Террасная доска листв. \"Экстра\" 25*140*1500мм*5шт",
-      "status": "ok",
-      "pack": 5,
-      "oldPack": 5,
-      "calculatedArea": 1.05,
-      "declaredArea": 1.05
-    },
-    {
       "url": "https://terem-krym.ru/tovar/2096",
       "title": "Террасная доска листв. \"Экстра\" 25*140*3000мм*5шт",
       "status": "ok",
@@ -3873,6 +3864,15 @@
       "oldPack": 5,
       "calculatedArea": 2.03,
       "declaredArea": 2.03
+    },
+    {
+      "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=1828",
+      "title": "Террасная доска листв. \"Экстра\" 25*140*1500мм*5шт",
+      "status": "ok",
+      "pack": 5,
+      "oldPack": 5,
+      "calculatedArea": 1.05,
+      "declaredArea": 1.05
     },
     {
       "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=3034",
@@ -5534,15 +5534,6 @@
       "declaredArea": 6.01
     },
     {
-      "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=1807",
-      "title": "Имитация бруса сосна/ель \"АВ\" 21*143(135)*5000мм*5шт",
-      "status": "ok",
-      "pack": 5,
-      "oldPack": 5,
-      "calculatedArea": 3.575,
-      "declaredArea": 3.58
-    },
-    {
       "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=1852",
       "title": "Имитация бруса сосна/ель \"АВ\" 21*143(135)*5500мм*5шт",
       "status": "ok",
@@ -5775,6 +5766,15 @@
       "oldPack": 5,
       "calculatedArea": 2.86,
       "declaredArea": 2.86
+    },
+    {
+      "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=1807",
+      "title": "Имитация бруса сосна/ель \"АВ\" 21*143(135)*5000мм*5шт",
+      "status": "ok",
+      "pack": 5,
+      "oldPack": 5,
+      "calculatedArea": 3.575,
+      "declaredArea": 3.58
     },
     {
       "url": "https://terem-krym.ru/catalog/imitaciya-brusa/sosna/imitatsiya-brusa-sosnael-av-211931853000mm4sht",

@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-16T13:24:41Z",
+  "at": "2026-11-23T15:47:28Z",
   "region": "Симферополь",
   "candidates": [
     {
@@ -27,12 +27,12 @@
     {
       "ownTitle": "Брусок строганый 40×40 мм, длина не указана, сорт AB",
       "ownUnit": "пог. м",
-      "ownPrice": 86,
+      "ownPrice": 87,
       "offers": [
         {
           "title": "Брусок строганный 40*40*3000 мм сорт АВ из хвойных пород",
           "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/brus-strogannyy-profilirovannyy/brusok-strogannyy-40-40-3000-mm-sort-av-iz-khvoynykh-porod-9-sht-up-profilirovannyy/",
-          "rawPrice": 260,
+          "rawPrice": 210,
           "rawUnit": "не указана",
           "pack": 9,
           "notes": [
@@ -75,7 +75,7 @@
         {
           "title": "Брусок строганный 40*50*3000 мм сорт АВ из хвойных пород",
           "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/brus-strogannyy-profilirovannyy/brusok-strogannyy-40-50-3000-mm-sort-av-iz-khvoynykh-porod-9-sht-up-profilirovannyy/",
-          "rawPrice": 290,
+          "rawPrice": 260,
           "rawUnit": "не указана",
           "pack": 9,
           "notes": [
@@ -97,7 +97,7 @@
         {
           "title": "Брусок строганный 50*50*3000 мм сорт АВ из хвойных пород",
           "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/brus-strogannyy-profilirovannyy/brusok-strogannyy-50-50-3000-mm-sort-av-iz-khvoynykh-porod-9-sht-up-profilirovannyy/",
-          "rawPrice": 335,
+          "rawPrice": 325,
           "rawUnit": "не указана",
           "pack": 9,
           "notes": [
@@ -114,7 +114,7 @@
     {
       "ownTitle": "Доска строганая 20×96×2 м, сорт AB",
       "ownUnit": "м²",
-      "ownPrice": 1145.8333333333333,
+      "ownPrice": 1151.0416666666667,
       "offers": [
         {
           "title": "Доска строганная 20*96*2000 мм сорт АВ",
@@ -148,7 +148,7 @@
         {
           "title": "Доска строганная 20*96*3000 мм сорт АВ",
           "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/doska-strogannaya-profilirovannaya/doska-strogannaya-20-96-3000-mm-sort-av-profilirovannaya-5sht-up-173-sht-m3/",
-          "rawPrice": 237,
+          "rawPrice": 327,
           "rawUnit": "не указана",
           "pack": 5,
           "notes": [
@@ -163,7 +163,7 @@
     {
       "ownTitle": "Доска строганая 20×120×3 м, сорт AB",
       "ownUnit": "м²",
-      "ownPrice": 1219.4444444444446,
+      "ownPrice": 1222.2222222222222,
       "offers": [
         {
           "title": "Доска строганная 20*120*3000 мм сорт АВ",
@@ -179,7 +179,7 @@
         {
           "title": "Доска строганная 20*120*3000 мм сорт АВ",
           "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/doska-strogannaya-profilirovannaya/doska-strogannaya-20-120-3000-mm-sort-av-profilirovannaya-5-sht-up-139-sht-m3/",
-          "rawPrice": 300,
+          "rawPrice": 330,
           "rawUnit": "не указана",
           "pack": 5,
           "notes": [
@@ -194,7 +194,7 @@
     {
       "ownTitle": "Доска строганая 45×96×6 м, сорт AB",
       "ownUnit": "шт.",
-      "ownPrice": 1473,
+      "ownPrice": 1411,
       "offers": [
         {
           "title": "Доска строганная 45*95*6000 мм сорт АВ",
@@ -214,7 +214,7 @@
     {
       "ownTitle": "Доска строганая 45×145×6 м, сорт AB",
       "ownUnit": "шт.",
-      "ownPrice": 2154,
+      "ownPrice": 2155,
       "offers": [
         {
           "title": "Доска строганная 45*145*6000 мм сорт АВ",
@@ -278,7 +278,7 @@
         {
           "title": "Евровагонка 12,5*96*2700 мм сорт АВ",
           "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-2700-mm-sort-av-10-shtuk-up-2-59-m2/",
-          "rawPrice": 520,
+          "rawPrice": 540,
           "rawUnit": "не указана",
           "pack": 10,
           "notes": [
@@ -319,7 +319,7 @@
         {
           "title": "Евровагонка 12,5*96*2000 мм сорт АВ",
           "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-2000-mm-sort-av-10-shtuk-up-1-92-m2/",
-          "rawPrice": 520,
+          "rawPrice": 540,
           "rawUnit": "шт.",
           "pack": 10,
           "notes": [
@@ -363,7 +363,7 @@
         {
           "title": "Евровагонка 12,5*96*3000 мм сорт С",
           "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-3000-mm-sort-s-10-shtuk-up-2-88-m2/",
-          "rawPrice": 345,
+          "rawPrice": 380,
           "rawUnit": "не указана",
           "pack": 10,
           "notes": [
@@ -422,7 +422,7 @@
     {
       "ownTitle": "Имитация бруса 20×146×6 м, сорт AB",
       "ownUnit": "м²",
-      "ownPrice": 1346,
+      "ownPrice": 1347,
       "offers": [
         {
           "title": "Имитация бруса 20*146*6000 мм сорт АВ",
@@ -443,7 +443,7 @@
     {
       "ownTitle": "Планкен прямой 20×96×3 м, сорт AB",
       "ownUnit": "м²",
-      "ownPrice": 1148,
+      "ownPrice": 1149,
       "offers": [
         {
           "title": "Планкен 20*96*3000 мм сорт АВ",
@@ -462,7 +462,7 @@
     {
       "ownTitle": "Планкен прямой 20×96×6 м, сорт AB",
       "ownUnit": "м²",
-      "ownPrice": 1244,
+      "ownPrice": 1245,
       "offers": [
         {
           "title": "Планкен 20*96*6000 мм сорт АВ",
@@ -481,12 +481,12 @@
     {
       "ownTitle": "Рейка строганая 20×40 мм, длина не указана, сорт AB",
       "ownUnit": "пог. м",
-      "ownPrice": 44,
+      "ownPrice": 45,
       "offers": [
         {
           "title": "Брусок строганный 20*40*3000 мм сорт АВ из хвойных пород",
           "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/brus-strogannyy-profilirovannyy/brusok-strogannyy-20-40-3000-mm-sort-av-iz-khvoynykh-porod-15-sht-up-profilirovannyy/",
-          "rawPrice": 127,
+          "rawPrice": 130,
           "rawUnit": "шт.",
           "pack": 15,
           "notes": [
@@ -505,12 +505,12 @@
     {
       "ownTitle": "Рейка строганая 20×40 мм, длина не указана, сорт BC",
       "ownUnit": "пог. м",
-      "ownPrice": 36,
+      "ownPrice": 37,
       "offers": [
         {
           "title": "Брусок строганный 20*40*3000 мм сорт ВС из хвойных пород",
           "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/brus-strogannyy-profilirovannyy/brusok-strogannyy-20-40-3000-mm-sort-vs-iz-khvoynykh-porod-15-sht-up-profilirovannyy/",
-          "rawPrice": 110,
+          "rawPrice": 115,
           "rawUnit": "не указана",
           "pack": 15,
           "notes": [
@@ -573,12 +573,12 @@
     {
       "ownTitle": "Вагонка Штиль 13×122×3 м, сорт AB",
       "ownUnit": "м²",
-      "ownPrice": 824,
+      "ownPrice": 825,
       "offers": [
         {
           "title": "Вагонка Штиль 13*122*3000 мм сорт АВ",
           "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/vagonka-shtil-13-122-3000-mm-sort-av-10-sht-up-3-66-m2/",
-          "rawPrice": 2780,
+          "rawPrice": 2790,
           "rawUnit": "уп.",
           "pack": 10,
           "notes": [
@@ -613,7 +613,7 @@
     {
       "title": "Брусок строганный 20*40*3000 мм сорт АВ из хвойных пород",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/brus-strogannyy-profilirovannyy/brusok-strogannyy-20-40-3000-mm-sort-av-iz-khvoynykh-porod-15-sht-up-profilirovannyy/",
-      "price": 127,
+      "price": 130,
       "priceUnit": "шт.",
       "pack": 15,
       "grade": "AB",
@@ -630,7 +630,7 @@
     {
       "title": "Брусок строганный 20*40*3000 мм сорт ВС из хвойных пород",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/brus-strogannyy-profilirovannyy/brusok-strogannyy-20-40-3000-mm-sort-vs-iz-khvoynykh-porod-15-sht-up-profilirovannyy/",
-      "price": 110,
+      "price": 115,
       "priceUnit": "не указана",
       "pack": 15,
       "grade": "BC",
@@ -662,7 +662,7 @@
     {
       "title": "Брусок строганный 40*40*3000 мм сорт АВ из хвойных пород",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/brus-strogannyy-profilirovannyy/brusok-strogannyy-40-40-3000-mm-sort-av-iz-khvoynykh-porod-9-sht-up-profilirovannyy/",
-      "price": 260,
+      "price": 210,
       "priceUnit": "не указана",
       "pack": 9,
       "grade": "AB",
@@ -694,7 +694,7 @@
     {
       "title": "Брусок строганный 40*50*3000 мм сорт АВ из хвойных пород",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/brus-strogannyy-profilirovannyy/brusok-strogannyy-40-50-3000-mm-sort-av-iz-khvoynykh-porod-9-sht-up-profilirovannyy/",
-      "price": 290,
+      "price": 260,
       "priceUnit": "не указана",
       "pack": 9,
       "grade": "AB",
@@ -710,7 +710,7 @@
     {
       "title": "Брусок строганный 50*50*3000 мм сорт АВ из хвойных пород",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/brus-strogannyy-profilirovannyy/brusok-strogannyy-50-50-3000-mm-sort-av-iz-khvoynykh-porod-9-sht-up-profilirovannyy/",
-      "price": 335,
+      "price": 325,
       "priceUnit": "не указана",
       "pack": 9,
       "grade": "AB",
@@ -754,7 +754,7 @@
     {
       "title": "Доска строганная 20*120*3000 мм сорт АВ",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/doska-strogannaya-profilirovannaya/doska-strogannaya-20-120-3000-mm-sort-av-profilirovannaya-5-sht-up-139-sht-m3/",
-      "price": 300,
+      "price": 330,
       "priceUnit": "не указана",
       "pack": 5,
       "grade": "AB",
@@ -798,7 +798,7 @@
     {
       "title": "Доска строганная 20*96*3000 мм сорт АВ",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/doska-strogannaya-profilirovannaya/doska-strogannaya-20-96-3000-mm-sort-av-profilirovannaya-5sht-up-173-sht-m3/",
-      "price": 237,
+      "price": 327,
       "priceUnit": "не указана",
       "pack": 5,
       "grade": "AB",
@@ -952,7 +952,7 @@
     {
       "title": "Евровагонка 12,5*96*2000 мм сорт АВ",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-2000-mm-sort-av-10-shtuk-up-1-92-m2/",
-      "price": 520,
+      "price": 540,
       "priceUnit": "шт.",
       "pack": 10,
       "grade": "AB",
@@ -986,7 +986,7 @@
     {
       "title": "Евровагонка 12,5*96*2550 мм сорт АВ",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-2550-mm-sort-av-10-shtuk-up-2-45m2/",
-      "price": 0,
+      "price": 540,
       "priceUnit": "не указана",
       "pack": 10,
       "grade": "AB",
@@ -1002,7 +1002,7 @@
     {
       "title": "Евровагонка 12,5*96*2550 мм сорт С",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-2550-mm-sort-s-10-shtuk-up-2-45m2/",
-      "price": 345,
+      "price": 380,
       "priceUnit": "не указана",
       "pack": 10,
       "grade": "C",
@@ -1019,7 +1019,7 @@
     {
       "title": "Евровагонка 12,5*96*2700 мм сорт АВ",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-2700-mm-sort-av-10-shtuk-up-2-59-m2/",
-      "price": 520,
+      "price": 540,
       "priceUnit": "не указана",
       "pack": 10,
       "grade": "AB",
@@ -1053,7 +1053,7 @@
     {
       "title": "Евровагонка 12,5*96*3000 мм сорт С",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-3000-mm-sort-s-10-shtuk-up-2-88-m2/",
-      "price": 345,
+      "price": 380,
       "priceUnit": "не указана",
       "pack": 10,
       "grade": "C",
@@ -1087,7 +1087,7 @@
     {
       "title": "Вагонка Штиль 13*122*3000 мм сорт АВ",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/vagonka-shtil-13-122-3000-mm-sort-av-10-sht-up-3-66-m2/",
-      "price": 2780,
+      "price": 2790,
       "priceUnit": "уп.",
       "pack": 10,
       "grade": "AB",
