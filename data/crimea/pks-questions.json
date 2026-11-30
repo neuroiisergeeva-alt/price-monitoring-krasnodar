@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-23T15:47:28Z",
+  "at": "2026-11-30T16:41:32Z",
   "region": "Симферополь",
   "candidates": [
     {
@@ -136,19 +136,8 @@
       "offers": [
         {
           "title": "Доска строганная 20*96*3000 мм сорт АВ",
-          "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/doska-strogannaya-profilirovannaya/doska-strogannaya-20-96-3000-mm-sort-av-profilirovannaya-173-sht-m3/",
-          "rawPrice": 270,
-          "rawUnit": "не указана",
-          "notes": [
-            "Регион источника: Симферополь; используется только simferopol.pksmarket.ru.",
-            "У основной цены карточки нет подписи единицы. Состав упаковки сам по себе не подтверждает, что опубликованная цена относится к упаковке.",
-            "В адресе/разделе указано «профилированный»; для строганой доски и брусков следует подтвердить форму профиля."
-          ]
-        },
-        {
-          "title": "Доска строганная 20*96*3000 мм сорт АВ",
           "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/doska-strogannaya-profilirovannaya/doska-strogannaya-20-96-3000-mm-sort-av-profilirovannaya-5sht-up-173-sht-m3/",
-          "rawPrice": 327,
+          "rawPrice": 237,
           "rawUnit": "не указана",
           "pack": 5,
           "notes": [
@@ -167,19 +156,8 @@
       "offers": [
         {
           "title": "Доска строганная 20*120*3000 мм сорт АВ",
-          "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/doska-strogannaya-profilirovannaya/doska-strogannaya-20-120-3000-mm-sort-av-profilirovannaya-139-sht-m3/",
-          "rawPrice": 1800,
-          "rawUnit": "не указана",
-          "notes": [
-            "Регион источника: Симферополь; используется только simferopol.pksmarket.ru.",
-            "У основной цены карточки нет подписи единицы. Состав упаковки сам по себе не подтверждает, что опубликованная цена относится к упаковке.",
-            "В адресе/разделе указано «профилированный»; для строганой доски и брусков следует подтвердить форму профиля."
-          ]
-        },
-        {
-          "title": "Доска строганная 20*120*3000 мм сорт АВ",
           "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/doska-strogannaya-profilirovannaya/doska-strogannaya-20-120-3000-mm-sort-av-profilirovannaya-5-sht-up-139-sht-m3/",
-          "rawPrice": 330,
+          "rawPrice": 300,
           "rawUnit": "не указана",
           "pack": 5,
           "notes": [
@@ -278,7 +256,7 @@
         {
           "title": "Евровагонка 12,5*96*2700 мм сорт АВ",
           "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-2700-mm-sort-av-10-shtuk-up-2-59-m2/",
-          "rawPrice": 540,
+          "rawPrice": 520,
           "rawUnit": "не указана",
           "pack": 10,
           "notes": [
@@ -319,7 +297,7 @@
         {
           "title": "Евровагонка 12,5*96*2000 мм сорт АВ",
           "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-2000-mm-sort-av-10-shtuk-up-1-92-m2/",
-          "rawPrice": 540,
+          "rawPrice": 520,
           "rawUnit": "шт.",
           "pack": 10,
           "notes": [
@@ -363,7 +341,7 @@
         {
           "title": "Евровагонка 12,5*96*3000 мм сорт С",
           "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-3000-mm-sort-s-10-shtuk-up-2-88-m2/",
-          "rawPrice": 380,
+          "rawPrice": 360,
           "rawUnit": "не указана",
           "pack": 10,
           "notes": [
@@ -739,22 +717,8 @@
     },
     {
       "title": "Доска строганная 20*120*3000 мм сорт АВ",
-      "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/doska-strogannaya-profilirovannaya/doska-strogannaya-20-120-3000-mm-sort-av-profilirovannaya-139-sht-m3/",
-      "price": 1800,
-      "priceUnit": "не указана",
-      "grade": "AB",
-      "wood": "ель/сосна",
-      "stock": "Можно заказать на сайте (InStock)",
-      "notes": [
-        "Регион источника: Симферополь; используется только simferopol.pksmarket.ru.",
-        "У основной цены карточки нет подписи единицы. Состав упаковки сам по себе не подтверждает, что опубликованная цена относится к упаковке.",
-        "В адресе/разделе указано «профилированный»; для строганой доски и брусков следует подтвердить форму профиля."
-      ]
-    },
-    {
-      "title": "Доска строганная 20*120*3000 мм сорт АВ",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/doska-strogannaya-profilirovannaya/doska-strogannaya-20-120-3000-mm-sort-av-profilirovannaya-5-sht-up-139-sht-m3/",
-      "price": 330,
+      "price": 300,
       "priceUnit": "не указана",
       "pack": 5,
       "grade": "AB",
@@ -783,22 +747,8 @@
     },
     {
       "title": "Доска строганная 20*96*3000 мм сорт АВ",
-      "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/doska-strogannaya-profilirovannaya/doska-strogannaya-20-96-3000-mm-sort-av-profilirovannaya-173-sht-m3/",
-      "price": 270,
-      "priceUnit": "не указана",
-      "grade": "AB",
-      "wood": "ель/сосна",
-      "stock": "Можно заказать на сайте (InStock)",
-      "notes": [
-        "Регион источника: Симферополь; используется только simferopol.pksmarket.ru.",
-        "У основной цены карточки нет подписи единицы. Состав упаковки сам по себе не подтверждает, что опубликованная цена относится к упаковке.",
-        "В адресе/разделе указано «профилированный»; для строганой доски и брусков следует подтвердить форму профиля."
-      ]
-    },
-    {
-      "title": "Доска строганная 20*96*3000 мм сорт АВ",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/doska-strogannaya-profilirovannaya/doska-strogannaya-20-96-3000-mm-sort-av-profilirovannaya-5sht-up-173-sht-m3/",
-      "price": 327,
+      "price": 237,
       "priceUnit": "не указана",
       "pack": 5,
       "grade": "AB",
@@ -952,7 +902,7 @@
     {
       "title": "Евровагонка 12,5*96*2000 мм сорт АВ",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-2000-mm-sort-av-10-shtuk-up-1-92-m2/",
-      "price": 540,
+      "price": 520,
       "priceUnit": "шт.",
       "pack": 10,
       "grade": "AB",
@@ -986,7 +936,7 @@
     {
       "title": "Евровагонка 12,5*96*2550 мм сорт АВ",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-2550-mm-sort-av-10-shtuk-up-2-45m2/",
-      "price": 540,
+      "price": 520,
       "priceUnit": "не указана",
       "pack": 10,
       "grade": "AB",
@@ -1002,7 +952,7 @@
     {
       "title": "Евровагонка 12,5*96*2550 мм сорт С",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-2550-mm-sort-s-10-shtuk-up-2-45m2/",
-      "price": 380,
+      "price": 360,
       "priceUnit": "не указана",
       "pack": 10,
       "grade": "C",
@@ -1019,7 +969,7 @@
     {
       "title": "Евровагонка 12,5*96*2700 мм сорт АВ",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-2700-mm-sort-av-10-shtuk-up-2-59-m2/",
-      "price": 540,
+      "price": 520,
       "priceUnit": "не указана",
       "pack": 10,
       "grade": "AB",
@@ -1053,7 +1003,7 @@
     {
       "title": "Евровагонка 12,5*96*3000 мм сорт С",
       "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-3000-mm-sort-s-10-shtuk-up-2-88-m2/",
-      "price": 380,
+      "price": 360,
       "priceUnit": "не указана",
       "pack": 10,
       "grade": "C",

@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-23T15:39:13.642Z",
+  "at": "2026-11-30T16:32:18.038Z",
   "moves": [],
   "errors": [
     {
@@ -13,12 +13,12 @@
     },
     {
       "seller": "les",
-      "group": "Евровагонка",
-      "url": "https://www.les-kraft.ru/catalog/k-9401331-vagonka_yevro",
+      "group": "Вагонка Штиль",
+      "url": "https://www.les-kraft.ru/catalog/k-9401337-vagonka_shtil",
       "ok": false,
       "count": 0,
       "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401331-vagonka_yevro\ncurl: (22) The requested URL returned error: 403\n"
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401337-vagonka_shtil\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "seller": "les",
@@ -40,12 +40,21 @@
     },
     {
       "seller": "les",
-      "group": "Вагонка Штиль",
-      "url": "https://www.les-kraft.ru/catalog/k-9401337-vagonka_shtil",
+      "group": "Евровагонка",
+      "url": "https://www.les-kraft.ru/catalog/k-9401331-vagonka_yevro",
       "ok": false,
       "count": 0,
       "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401337-vagonka_shtil\ncurl: (22) The requested URL returned error: 403\n"
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401331-vagonka_yevro\ncurl: (22) The requested URL returned error: 403\n"
+    },
+    {
+      "seller": "les",
+      "group": "Палубная доска",
+      "url": "https://www.les-kraft.ru/catalog/k-9401342-terrasnaya_doska",
+      "ok": false,
+      "count": 0,
+      "complete": false,
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401342-terrasnaya_doska\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "seller": "les",
@@ -58,15 +67,6 @@
     },
     {
       "seller": "les",
-      "group": "Доска строганая",
-      "url": "https://www.les-kraft.ru/catalog/k-9401377-doska_strogannaya",
-      "ok": false,
-      "count": 0,
-      "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401377-doska_strogannaya\ncurl: (22) The requested URL returned error: 403\n"
-    },
-    {
-      "seller": "les",
       "group": "Планкен скошенный",
       "url": "https://www.les-kraft.ru/catalog/k-9401343-planken",
       "ok": false,
@@ -76,12 +76,12 @@
     },
     {
       "seller": "les",
-      "group": "Палубная доска",
-      "url": "https://www.les-kraft.ru/catalog/k-9401342-terrasnaya_doska",
+      "group": "Доска строганая",
+      "url": "https://www.les-kraft.ru/catalog/k-9401377-doska_strogannaya",
       "ok": false,
       "count": 0,
       "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401342-terrasnaya_doska\ncurl: (22) The requested URL returned error: 403\n"
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401377-doska_strogannaya\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "seller": "les",
@@ -103,21 +103,21 @@
     },
     {
       "seller": "les",
-      "group": "Мебельный щит",
-      "url": "https://www.les-kraft.ru/catalog/k-9401385-mebelny_shchit_sosna_yel",
-      "ok": false,
-      "count": 0,
-      "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401385-mebelny_shchit_sosna_yel\ncurl: (22) The requested URL returned error: 403\n"
-    },
-    {
-      "seller": "les",
       "group": "Рейка строганая",
       "url": "https://www.les-kraft.ru/catalog/k-9401372-reyka_brusok_strogannaya",
       "ok": false,
       "count": 0,
       "complete": false,
       "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401372-reyka_brusok_strogannaya\ncurl: (22) The requested URL returned error: 403\n"
+    },
+    {
+      "seller": "les",
+      "group": "Мебельный щит",
+      "url": "https://www.les-kraft.ru/catalog/k-9401385-mebelny_shchit_sosna_yel",
+      "ok": false,
+      "count": 0,
+      "complete": false,
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401385-mebelny_shchit_sosna_yel\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "seller": "les",
@@ -130,12 +130,12 @@
     },
     {
       "seller": "les",
-      "group": "Плинтус",
-      "url": "https://www.les-kraft.ru/catalog/k-9401347-plintusa",
+      "group": "Уголок",
+      "url": "https://www.les-kraft.ru/catalog/k-9401348-ugolki",
       "ok": false,
       "count": 0,
       "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401347-plintusa\ncurl: (22) The requested URL returned error: 403\n"
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401348-ugolki\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "seller": "les",
@@ -148,12 +148,12 @@
     },
     {
       "seller": "les",
-      "group": "Уголок",
-      "url": "https://www.les-kraft.ru/catalog/k-9401348-ugolki",
+      "group": "Плинтус",
+      "url": "https://www.les-kraft.ru/catalog/k-9401347-plintusa",
       "ok": false,
       "count": 0,
       "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401348-ugolki\ncurl: (22) The requested URL returned error: 403\n"
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401347-plintusa\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "seller": "les",
@@ -163,15 +163,6 @@
       "count": 0,
       "complete": false,
       "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401403-polok\ncurl: (22) The requested URL returned error: 403\n"
-    },
-    {
-      "seller": "les",
-      "group": "Штапик",
-      "url": "https://www.les-kraft.ru/catalog/k-9401350-shtapik",
-      "ok": false,
-      "count": 0,
-      "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401350-shtapik\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "seller": "les",
@@ -193,6 +184,24 @@
     },
     {
       "seller": "les",
+      "group": "Штапик",
+      "url": "https://www.les-kraft.ru/catalog/k-9401350-shtapik",
+      "ok": false,
+      "count": 0,
+      "complete": false,
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401350-shtapik\ncurl: (22) The requested URL returned error: 403\n"
+    },
+    {
+      "seller": "les",
+      "group": "Столбы для лестниц",
+      "url": "https://www.les-kraft.ru/catalog/k-9401399-stolby_zakhodnyye",
+      "ok": false,
+      "count": 0,
+      "complete": false,
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401399-stolby_zakhodnyye\ncurl: (22) The requested URL returned error: 403\n"
+    },
+    {
+      "seller": "les",
       "group": "Поручни",
       "url": "https://www.les-kraft.ru/catalog/k-9401397-poruchni_podbalyasenniki",
       "ok": false,
@@ -211,30 +220,12 @@
     },
     {
       "seller": "les",
-      "group": "Столбы для лестниц",
-      "url": "https://www.les-kraft.ru/catalog/k-9401399-stolby_zakhodnyye",
-      "ok": false,
-      "count": 0,
-      "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401399-stolby_zakhodnyye\ncurl: (22) The requested URL returned error: 403\n"
-    },
-    {
-      "seller": "les",
       "group": "Тетива",
       "url": "https://www.les-kraft.ru/catalog/k-9401394-tetiva",
       "ok": false,
       "count": 0,
       "complete": false,
       "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401394-tetiva\ncurl: (22) The requested URL returned error: 403\n"
-    },
-    {
-      "seller": "les",
-      "group": "Брус строганый",
-      "url": "https://www.les-kraft.ru/catalog/k-9401379-brus_stroganny",
-      "ok": false,
-      "count": 0,
-      "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401379-brus_stroganny\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "group": "Мебельный щит",
@@ -253,6 +244,15 @@
       "count": 0,
       "complete": false,
       "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401402-vagonka\ncurl: (22) The requested URL returned error: 403\n"
+    },
+    {
+      "seller": "les",
+      "group": "Брус строганый",
+      "url": "https://www.les-kraft.ru/catalog/k-9401379-brus_stroganny",
+      "ok": false,
+      "count": 0,
+      "complete": false,
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401379-brus_stroganny\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "seller": "tech",

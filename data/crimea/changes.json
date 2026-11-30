@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-23T15:47:11Z",
+  "at": "2026-11-30T16:41:16Z",
   "changes": [],
   "higher": [
     {
@@ -441,7 +441,7 @@
       "ours": 2155,
       "competitor": 2105,
       "difference": 50,
-      "availability": "В наличии: 242 шт",
+      "availability": "В наличии: 546 шт",
       "referenceWithoutStock": false,
       "change": 0,
       "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=1317"
@@ -453,7 +453,7 @@
       "ours": 2897,
       "competitor": 2831,
       "difference": 66,
-      "availability": "В наличии: 124 шт",
+      "availability": "В наличии: 354 шт",
       "referenceWithoutStock": false,
       "change": 0,
       "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=1503"
@@ -705,7 +705,7 @@
       "ours": 622,
       "competitor": 557.1249215317013,
       "difference": 64.87507846829874,
-      "availability": "В наличии: 452 упак",
+      "availability": "В наличии: 524 упак",
       "referenceWithoutStock": false,
       "change": 0,
       "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=1217"
@@ -755,107 +755,67 @@
     }
   ],
   "pks": {
-    "at": "2026-11-23T15:47:28Z",
+    "at": "2026-11-30T16:41:32Z",
     "region": "Симферополь",
-    "offers": 33,
-    "priced": 31,
-    "pendingUnits": 21,
+    "offers": 31,
+    "priced": 29,
+    "pendingUnits": 19,
     "rawMoves": [
-      {
-        "title": "Брусок строганный 20*40*3000 мм сорт АВ из хвойных пород",
-        "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/brus-strogannyy-profilirovannyy/brusok-strogannyy-20-40-3000-mm-sort-av-iz-khvoynykh-porod-15-sht-up-profilirovannyy/",
-        "before": 127,
-        "after": 130,
-        "change": 3,
-        "unit": "шт."
-      },
-      {
-        "title": "Брусок строганный 20*40*3000 мм сорт ВС из хвойных пород",
-        "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/brus-strogannyy-profilirovannyy/brusok-strogannyy-20-40-3000-mm-sort-vs-iz-khvoynykh-porod-15-sht-up-profilirovannyy/",
-        "before": 110,
-        "after": 115,
-        "change": 5,
-        "unit": "не указана"
-      },
-      {
-        "title": "Брусок строганный 40*40*3000 мм сорт АВ из хвойных пород",
-        "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/brus-strogannyy-profilirovannyy/brusok-strogannyy-40-40-3000-mm-sort-av-iz-khvoynykh-porod-9-sht-up-profilirovannyy/",
-        "before": 260,
-        "after": 210,
-        "change": -50,
-        "unit": "не указана"
-      },
-      {
-        "title": "Брусок строганный 40*50*3000 мм сорт АВ из хвойных пород",
-        "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/brus-strogannyy-profilirovannyy/brusok-strogannyy-40-50-3000-mm-sort-av-iz-khvoynykh-porod-9-sht-up-profilirovannyy/",
-        "before": 290,
-        "after": 260,
-        "change": -30,
-        "unit": "не указана"
-      },
-      {
-        "title": "Брусок строганный 50*50*3000 мм сорт АВ из хвойных пород",
-        "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/brus-strogannyy-profilirovannyy/brusok-strogannyy-50-50-3000-mm-sort-av-iz-khvoynykh-porod-9-sht-up-profilirovannyy/",
-        "before": 335,
-        "after": 325,
-        "change": -10,
-        "unit": "не указана"
-      },
       {
         "title": "Доска строганная 20*120*3000 мм сорт АВ",
         "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/doska-strogannaya-profilirovannaya/doska-strogannaya-20-120-3000-mm-sort-av-profilirovannaya-5-sht-up-139-sht-m3/",
-        "before": 300,
-        "after": 330,
-        "change": 30,
+        "before": 330,
+        "after": 300,
+        "change": -30,
         "unit": "не указана"
       },
       {
         "title": "Доска строганная 20*96*3000 мм сорт АВ",
         "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/doska-strogannaya-profilirovannaya/doska-strogannaya-20-96-3000-mm-sort-av-profilirovannaya-5sht-up-173-sht-m3/",
-        "before": 237,
-        "after": 327,
-        "change": 90,
+        "before": 327,
+        "after": 237,
+        "change": -90,
         "unit": "не указана"
       },
       {
         "title": "Евровагонка 12,5*96*2000 мм сорт АВ",
         "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-2000-mm-sort-av-10-shtuk-up-1-92-m2/",
-        "before": 520,
-        "after": 540,
-        "change": 20,
+        "before": 540,
+        "after": 520,
+        "change": -20,
         "unit": "шт."
+      },
+      {
+        "title": "Евровагонка 12,5*96*2550 мм сорт АВ",
+        "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-2550-mm-sort-av-10-shtuk-up-2-45m2/",
+        "before": 540,
+        "after": 520,
+        "change": -20,
+        "unit": "не указана"
       },
       {
         "title": "Евровагонка 12,5*96*2550 мм сорт С",
         "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-2550-mm-sort-s-10-shtuk-up-2-45m2/",
-        "before": 345,
-        "after": 380,
-        "change": 35,
+        "before": 380,
+        "after": 360,
+        "change": -20,
         "unit": "не указана"
       },
       {
         "title": "Евровагонка 12,5*96*2700 мм сорт АВ",
         "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-2700-mm-sort-av-10-shtuk-up-2-59-m2/",
-        "before": 520,
-        "after": 540,
-        "change": 20,
+        "before": 540,
+        "after": 520,
+        "change": -20,
         "unit": "не указана"
       },
       {
         "title": "Евровагонка 12,5*96*3000 мм сорт С",
         "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/evrovagonka-12-5-96-3000-mm-sort-s-10-shtuk-up-2-88-m2/",
-        "before": 345,
-        "after": 380,
-        "change": 35,
+        "before": 380,
+        "after": 360,
+        "change": -20,
         "unit": "не указана"
-      },
-      {
-        "title": "Вагонка Штиль 13*122*3000 мм сорт АВ",
-        "url": "https://simferopol.pksmarket.ru/catalog/pilomaterialy/vagonka/vagonka-shtil-13-122-3000-mm-sort-av-10-sht-up-3-66-m2/",
-        "before": 2780,
-        "after": 2790,
-        "change": 10,
-        "unit": "уп."
       }
     ]
   }
