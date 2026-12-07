@@ -1,15 +1,24 @@
 {
-  "at": "2026-11-30T16:32:18.038Z",
+  "at": "2026-12-07T16:38:07.326Z",
   "moves": [],
   "errors": [
     {
-      "group": "Вагонка Штиль",
-      "url": "https://xn----7sbabaxdwcwfeiwfkdyffqm6s.xn--p1ai/products/vagonka-shtil-listvennicza/",
+      "group": "Брусок строганый",
+      "url": "https://xn----7sbabaxdwcwfeiwfkdyffqm6s.xn--p1ai/products/brusok-stroganyj-el-sosna/",
       "seller": "ours",
       "ok": false,
       "count": 0,
       "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://xn----7sbabaxdwcwfeiwfkdyffqm6s.xn--p1ai/products/vagonka-shtil-listvennicza/\ncurl: (22) The requested URL returned error: 404\n"
+      "reason": "Не распознаны товарные цены"
+    },
+    {
+      "group": "Рейка строганая",
+      "url": "https://xn----7sbabaxdwcwfeiwfkdyffqm6s.xn--p1ai/products/rejka-stroganaya-el-sosna/",
+      "seller": "ours",
+      "ok": false,
+      "count": 0,
+      "complete": false,
+      "reason": "Не распознаны товарные цены"
     },
     {
       "seller": "les",
@@ -22,21 +31,21 @@
     },
     {
       "seller": "les",
-      "group": "Имитация бруса",
-      "url": "https://www.les-kraft.ru/catalog/k-9401339-imitatsiya_brusa",
-      "ok": false,
-      "count": 0,
-      "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401339-imitatsiya_brusa\ncurl: (22) The requested URL returned error: 403\n"
-    },
-    {
-      "seller": "les",
       "group": "Блок-хаус",
       "url": "https://www.les-kraft.ru/catalog/k-9401340-blok_khaus",
       "ok": false,
       "count": 0,
       "complete": false,
       "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401340-blok_khaus\ncurl: (22) The requested URL returned error: 403\n"
+    },
+    {
+      "seller": "les",
+      "group": "Имитация бруса",
+      "url": "https://www.les-kraft.ru/catalog/k-9401339-imitatsiya_brusa",
+      "ok": false,
+      "count": 0,
+      "complete": false,
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401339-imitatsiya_brusa\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "seller": "les",
@@ -49,30 +58,12 @@
     },
     {
       "seller": "les",
-      "group": "Палубная доска",
-      "url": "https://www.les-kraft.ru/catalog/k-9401342-terrasnaya_doska",
-      "ok": false,
-      "count": 0,
-      "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401342-terrasnaya_doska\ncurl: (22) The requested URL returned error: 403\n"
-    },
-    {
-      "seller": "les",
       "group": "Доска пола",
       "url": "https://www.les-kraft.ru/catalog/k-9401341-doska_pola",
       "ok": false,
       "count": 0,
       "complete": false,
       "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401341-doska_pola\ncurl: (22) The requested URL returned error: 403\n"
-    },
-    {
-      "seller": "les",
-      "group": "Планкен скошенный",
-      "url": "https://www.les-kraft.ru/catalog/k-9401343-planken",
-      "ok": false,
-      "count": 0,
-      "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401343-planken\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "seller": "les",
@@ -85,12 +76,21 @@
     },
     {
       "seller": "les",
-      "group": "Клеёный брус",
-      "url": "https://www.les-kraft.ru/catalog/k-9401382-kleyeny_brus_sosna_yel",
+      "group": "Планкен скошенный",
+      "url": "https://www.les-kraft.ru/catalog/k-9401343-planken",
       "ok": false,
       "count": 0,
       "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401382-kleyeny_brus_sosna_yel\ncurl: (22) The requested URL returned error: 403\n"
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401343-planken\ncurl: (22) The requested URL returned error: 403\n"
+    },
+    {
+      "seller": "les",
+      "group": "Палубная доска",
+      "url": "https://www.les-kraft.ru/catalog/k-9401342-terrasnaya_doska",
+      "ok": false,
+      "count": 0,
+      "complete": false,
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401342-terrasnaya_doska\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "seller": "les",
@@ -103,12 +103,12 @@
     },
     {
       "seller": "les",
-      "group": "Рейка строганая",
-      "url": "https://www.les-kraft.ru/catalog/k-9401372-reyka_brusok_strogannaya",
+      "group": "Клеёный брус",
+      "url": "https://www.les-kraft.ru/catalog/k-9401382-kleyeny_brus_sosna_yel",
       "ok": false,
       "count": 0,
       "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401372-reyka_brusok_strogannaya\ncurl: (22) The requested URL returned error: 403\n"
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401382-kleyeny_brus_sosna_yel\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "seller": "les",
@@ -121,12 +121,12 @@
     },
     {
       "seller": "les",
-      "group": "Раскладка / нащельник",
-      "url": "https://www.les-kraft.ru/catalog/k-9401349-pritvory_raskladki",
+      "group": "Рейка строганая",
+      "url": "https://www.les-kraft.ru/catalog/k-9401372-reyka_brusok_strogannaya",
       "ok": false,
       "count": 0,
       "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401349-pritvory_raskladki\ncurl: (22) The requested URL returned error: 403\n"
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401372-reyka_brusok_strogannaya\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "seller": "les",
@@ -157,21 +157,12 @@
     },
     {
       "seller": "les",
-      "group": "Полог",
-      "url": "https://www.les-kraft.ru/catalog/k-9401403-polok",
+      "group": "Раскладка / нащельник",
+      "url": "https://www.les-kraft.ru/catalog/k-9401349-pritvory_raskladki",
       "ok": false,
       "count": 0,
       "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401403-polok\ncurl: (22) The requested URL returned error: 403\n"
-    },
-    {
-      "seller": "les",
-      "group": "Ступени",
-      "url": "https://www.les-kraft.ru/catalog/k-9401392-stupeni",
-      "ok": false,
-      "count": 0,
-      "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401392-stupeni\ncurl: (22) The requested URL returned error: 403\n"
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401349-pritvory_raskladki\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "seller": "les",
@@ -193,21 +184,39 @@
     },
     {
       "seller": "les",
+      "group": "Ступени",
+      "url": "https://www.les-kraft.ru/catalog/k-9401392-stupeni",
+      "ok": false,
+      "count": 0,
+      "complete": false,
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401392-stupeni\ncurl: (22) The requested URL returned error: 403\n"
+    },
+    {
+      "seller": "les",
+      "group": "Полог",
+      "url": "https://www.les-kraft.ru/catalog/k-9401403-polok",
+      "ok": false,
+      "count": 0,
+      "complete": false,
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401403-polok\ncurl: (22) The requested URL returned error: 403\n"
+    },
+    {
+      "seller": "les",
+      "group": "Тетива",
+      "url": "https://www.les-kraft.ru/catalog/k-9401394-tetiva",
+      "ok": false,
+      "count": 0,
+      "complete": false,
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401394-tetiva\ncurl: (22) The requested URL returned error: 403\n"
+    },
+    {
+      "seller": "les",
       "group": "Столбы для лестниц",
       "url": "https://www.les-kraft.ru/catalog/k-9401399-stolby_zakhodnyye",
       "ok": false,
       "count": 0,
       "complete": false,
       "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401399-stolby_zakhodnyye\ncurl: (22) The requested URL returned error: 403\n"
-    },
-    {
-      "seller": "les",
-      "group": "Поручни",
-      "url": "https://www.les-kraft.ru/catalog/k-9401397-poruchni_podbalyasenniki",
-      "ok": false,
-      "count": 0,
-      "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401397-poruchni_podbalyasenniki\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "seller": "les",
@@ -220,21 +229,12 @@
     },
     {
       "seller": "les",
-      "group": "Тетива",
-      "url": "https://www.les-kraft.ru/catalog/k-9401394-tetiva",
+      "group": "Поручни",
+      "url": "https://www.les-kraft.ru/catalog/k-9401397-poruchni_podbalyasenniki",
       "ok": false,
       "count": 0,
       "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401394-tetiva\ncurl: (22) The requested URL returned error: 403\n"
-    },
-    {
-      "group": "Мебельный щит",
-      "url": "https://www.les-kraft.ru/catalog/k-9401386-mebelny_shchit_listvennitsa",
-      "seller": "les",
-      "ok": false,
-      "count": 0,
-      "complete": false,
-      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401386-mebelny_shchit_listvennitsa\ncurl: (22) The requested URL returned error: 403\n"
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401397-poruchni_podbalyasenniki\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
       "group": "Евровагонка",
@@ -246,6 +246,15 @@
       "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401402-vagonka\ncurl: (22) The requested URL returned error: 403\n"
     },
     {
+      "group": "Мебельный щит",
+      "url": "https://www.les-kraft.ru/catalog/k-9401386-mebelny_shchit_listvennitsa",
+      "seller": "les",
+      "ok": false,
+      "count": 0,
+      "complete": false,
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401386-mebelny_shchit_listvennitsa\ncurl: (22) The requested URL returned error: 403\n"
+    },
+    {
       "seller": "les",
       "group": "Брус строганый",
       "url": "https://www.les-kraft.ru/catalog/k-9401379-brus_stroganny",
@@ -253,6 +262,24 @@
       "count": 0,
       "complete": false,
       "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/catalog/k-9401379-brus_stroganny\ncurl: (22) The requested URL returned error: 403\n"
+    },
+    {
+      "group": "Клеёный брус",
+      "url": "https://les-dvm.ru/catalog/detail/brus-kleenyy-konstruktsionnyy-khvoy-90-150-150-600/",
+      "seller": "dvm",
+      "ok": false,
+      "count": 0,
+      "complete": false,
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://les-dvm.ru/catalog/detail/brus-kleenyy-konstruktsionnyy-khvoy-90-150-150-600/\ncurl: (60) SSL certificate OpenSSL verify result: certificate has expired (10)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.\n"
+    },
+    {
+      "group": "Профилированный брус «Лунный паз»",
+      "url": "https://les-dvm.ru/catalog/detail/lunnyy-paz-khvoya-42kh95-115/",
+      "seller": "dvm",
+      "ok": false,
+      "count": 0,
+      "complete": false,
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://les-dvm.ru/catalog/detail/lunnyy-paz-khvoya-42kh95-115/\ncurl: (60) SSL certificate OpenSSL verify result: certificate has expired (10)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.\n"
     },
     {
       "seller": "tech",
@@ -279,6 +306,14 @@
       "ok": false,
       "count": 0,
       "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://www.les-kraft.ru/prices\ncurl: (22) The requested URL returned error: 403\n"
+    },
+    {
+      "seller": "dvm-file",
+      "group": "PDF Деревообработчик",
+      "url": "https://les-dvm.ru/documents/",
+      "ok": false,
+      "count": 0,
+      "reason": "Command failed: curl --silent --show-error --fail --location --max-time 25 --user-agent Mozilla/5.0 (compatible; LumberPriceMonitor/1.0) https://les-dvm.ru/documents/\ncurl: (60) SSL certificate OpenSSL verify result: certificate has expired (10)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.\n"
     }
   ]
 }

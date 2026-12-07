@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-30T16:41:16Z",
+  "at": "2026-12-07T16:46:00Z",
   "rows": [
     {
       "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=2806",
@@ -429,15 +429,6 @@
       "oldPack": 9,
       "calculatedArea": 5.31,
       "declaredArea": 5.31
-    },
-    {
-      "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=1875",
-      "title": "Вагонка штиль сосна/ель \"АВ\" 13*118(110)*6000мм*9шт",
-      "status": "ok",
-      "pack": 9,
-      "oldPack": 9,
-      "calculatedArea": 6.372,
-      "declaredArea": 6.37
     },
     {
       "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=1217",
@@ -1364,6 +1355,15 @@
       "declaredArea": 5.66
     },
     {
+      "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=1875",
+      "title": "Вагонка штиль сосна/ель \"АВ\" 13*118(110)*6000мм*9шт",
+      "status": "ok",
+      "pack": 9,
+      "oldPack": 9,
+      "calculatedArea": 6.372,
+      "declaredArea": 6.37
+    },
+    {
       "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=2892",
       "title": "Вагонка штиль сосна/ель \"АВ\" 16*143(135)*6000мм*7шт",
       "status": "ok",
@@ -1668,6 +1668,402 @@
       "oldPack": 10,
       "calculatedArea": 5.76,
       "declaredArea": 5.76
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-25401900mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 25*40*1900мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 11.4 м² не соответствует 6 доскам: 0.4560 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-25402000mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 25*40*2000мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 12 м² не соответствует 6 доскам: 0.4800 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-25402100mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 25*40*2100мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 12.6 м² не соответствует 6 доскам: 0.5040 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-25402200mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 25*40*2200мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 13.2 м² не соответствует 6 доскам: 0.5280 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-25402500mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 25*40*2500мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 15 м² не соответствует 6 доскам: 0.6000 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-25402600mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 25*40*2600мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 15.6 м² не соответствует 6 доскам: 0.6240 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-25402900mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 25*40*2900мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 17.4 м² не соответствует 6 доскам: 0.6960 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-25403000mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 25*40*3000мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 18 м² не соответствует 6 доскам: 0.7200 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-30401800mm8sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 30*40*1800мм*8шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 12.6 м² не соответствует 8 доскам: 0.5760 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-30402300mm8sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 30*40*2300мм*8шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 18.4 м² не соответствует 8 доскам: 0.7360 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-30402500mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 30*40*2500мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 15 м² не соответствует 6 доскам: 0.6000 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-30402600mm8sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 30*40*2600мм*8шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 20.8 м² не соответствует 8 доскам: 0.8320 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-30402800mm8sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 30*40*2800мм*8шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 22.4 м² не соответствует 8 доскам: 0.8960 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-30402900mm8sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 30*40*2900мм*8шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 23.2 м² не соответствует 8 доскам: 0.9280 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-30403000mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 30*40*3000мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 18 м² не соответствует 6 доскам: 0.7200 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40401000mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*1000мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 6 м² не соответствует 6 доскам: 0.2400 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40401100mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*1100мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 6.6 м² не соответствует 6 доскам: 0.2640 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40401200mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*1200мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 7.2 м² не соответствует 6 доскам: 0.2880 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40401300mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*1300мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 7.8 м² не соответствует 6 доскам: 0.3120 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40401400mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*1400мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 8.4 м² не соответствует 6 доскам: 0.3360 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40401500mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*1500мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 9 м² не соответствует 6 доскам: 0.3600 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40401600mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*1600мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 9.6 м² не соответствует 6 доскам: 0.3840 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40401700mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*1700мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 10.2 м² не соответствует 6 доскам: 0.4080 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40401800mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*1800мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 10.8 м² не соответствует 6 доскам: 0.4320 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40401900mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*1900мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 11.4 м² не соответствует 6 доскам: 0.4560 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40402000mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*2000мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 12 м² не соответствует 6 доскам: 0.4800 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40402100mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*2100мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 12.6 м² не соответствует 6 доскам: 0.5040 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40402200mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*2200мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 13.2 м² не соответствует 6 доскам: 0.5280 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40402300mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*2300мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 13.8 м² не соответствует 6 доскам: 0.5520 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40402500mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*2500мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 15 м² не соответствует 6 доскам: 0.6000 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40402600mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*2600мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 15.6 м² не соответствует 6 доскам: 0.6240 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40402700mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*2700мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 16.2 м² не соответствует 6 доскам: 0.6480 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40402800mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*2800мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 16.8 м² не соответствует 6 доскам: 0.6720 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40402900mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*40*2900мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 17.4 м² не соответствует 6 доскам: 0.6960 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40501000mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*1000мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 6 м² не соответствует 6 доскам: 0.3000 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40501100mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*1100мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 6.6 м² не соответствует 6 доскам: 0.3300 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40501200mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*1200мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 7.2 м² не соответствует 6 доскам: 0.3600 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40501300mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*1300мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 7.8 м² не соответствует 6 доскам: 0.3900 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40501400mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*1400мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 8.4 м² не соответствует 6 доскам: 0.4200 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40501500mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*1500мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 9 м² не соответствует 6 доскам: 0.4500 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40501600mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*1600мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 9.6 м² не соответствует 6 доскам: 0.4800 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40501700mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*1700мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 10.2 м² не соответствует 6 доскам: 0.5100 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40501800mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*1800мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 10.8 м² не соответствует 6 доскам: 0.5400 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40501900mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*1900мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 11.4 м² не соответствует 6 доскам: 0.5700 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40502000mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*2000мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 12 м² не соответствует 6 доскам: 0.6000 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40502100mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*2100мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 12.6 м² не соответствует 6 доскам: 0.6300 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40502200mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*2200мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 13.2 м² не соответствует 6 доскам: 0.6600 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40502300mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*2300мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 13.8 м² не соответствует 6 доскам: 0.6900 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40502400mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*2400мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 14.4 м² не соответствует 6 доскам: 0.7200 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40502500mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*2500мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 15.6 м² не соответствует 6 доскам: 0.7500 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40502600mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*2600мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 15.6 м² не соответствует 6 доскам: 0.7800 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40502700mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*2700мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 16.2 м² не соответствует 6 доскам: 0.8100 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40502800mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*2800мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 16.8 м² не соответствует 6 доскам: 0.8400 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-av-40502900mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"АВ\" 40*50*2900мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 17.4 м² не соответствует 6 доскам: 0.8700 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-s-25403000mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"С\" 25*40*3000мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 18 м² не соответствует 6 доскам: 0.7200 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-s-30402100mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"С\" 30*40*2100мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 12.6 м² не соответствует 6 доскам: 0.5040 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-s-30403000mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"С\" 30*40*3000мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 18 м² не соответствует 6 доскам: 0.7200 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-s-40402100mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"С\" 40*40*2100мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 12.6 м² не соответствует 6 доскам: 0.5040 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-s-40402700mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"С\" 40*40*2700мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 16.2 м² не соответствует 6 доскам: 0.6480 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-s-40403000mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"С\" 40*40*3000мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 18 м² не соответствует 6 доскам: 0.7200 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-s-40501800mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"С\" 40*50*1800мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 10.8 м² не соответствует 6 доскам: 0.5400 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-s-40502000mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"С\" 40*50*2000мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 12 м² не соответствует 6 доскам: 0.6000 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-s-40502300mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"С\" 40*50*2300мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 13.8 м² не соответствует 6 доскам: 0.6900 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-s-40502500mm6sht-profilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"С\" 40*50*2500мм*6шт (профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 15 м² не соответствует 6 доскам: 0.7500 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-s-40502800mm6shtprofilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"С\" 40*50*2800мм*6шт(профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 16.8 м² не соответствует 6 доскам: 0.8400 м². Требуется уточнение единицы/упаковки"
+    },
+    {
+      "url": "https://terem-krym.ru/catalog/brus/sosna/brusok-sosna-s-40502900mm6shtprofilir-okpd2-kod-16102",
+      "title": "Брусок сосна \"С\" 40*50*2900мм*6шт(профилир. ОКПД2 код 16.10.2)",
+      "status": "error",
+      "details": "Error: Площадь упаковки в калькуляторе 17.4 м² не соответствует 6 доскам: 0.8700 м². Требуется уточнение единицы/упаковки"
     },
     {
       "url": "https://terem-krym.ru/index.php?route=product%2Fproduct&product_id=2034",
